@@ -1,0 +1,6 @@
+__pycache__/
+*.db
+parachute-ramp.json
+parachute-traces*
+dist/
+*.egg-info/

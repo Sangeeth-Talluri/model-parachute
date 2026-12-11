@@ -1,0 +1,29 @@
+{
+  "legacy": {
+    "kind": "openai-compat",
+    "model": "gpt-4o",
+    "base_url": "https://api.openai.com/v1",
+    "api_key_env": "OPENAI_API_KEY",
+    "price_in_per_m": 2.5,
+    "price_out_per_m": 10.0
+  },
+  "candidate": {
+    "kind": "openai-compat",
+    "model": "llama-3.3-70b",
+    "base_url": "http://localhost:11434/v1",
+    "api_key_env": "OLLAMA_API_KEY",
+    "price_in_per_m": 0,
+    "price_out_per_m": 0
+  },
+  "gates": {
+    "tolerance": 0.02,
+    "min_judge": 3.5,
+    "grounding": 3.5,
+    "policy": 4.0,
+    "format": 3.5,
+    "helpfulness": 3.5
+  },
+  "golden": "golden.jsonl",
+  "traces_db": "parachute-traces.db",
+  "ramp_state": "parachute-ramp.json"
+}

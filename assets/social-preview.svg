@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640">
+<rect width="1280" height="640" fill="#0b1020"/>
+<path d="M340 300 Q640 60 940 300 L640 300 Z" fill="#6d28d9"/>
+<path d="M340 300 L560 470 M940 300 L720 470 M640 300 L640 470" stroke="#e2e8f0" stroke-width="6"/>
+<rect x="560" y="470" width="160" height="70" rx="14" fill="#f59e0b"/>
+<text x="640" y="515" font-family="sans-serif" font-size="34" font-weight="bold" fill="#0b1020" text-anchor="middle">LLM</text>
+<text x="640" y="150" font-family="sans-serif" font-size="72" font-weight="bold" fill="#ffffff" text-anchor="middle">ModelParachute</text>
+<text x="640" y="600" font-family="sans-serif" font-size="36" fill="#cbd5e1" text-anchor="middle">Switch models. Land safely.</text>
+</svg>

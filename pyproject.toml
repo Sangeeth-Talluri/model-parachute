@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modelparachute"
+version = "0.1.0"
+description = "Switch LLM models and providers with confidence: golden-set replay, shadow traffic, judge gates, canary ramp with auto-rollback."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+keywords = ["llm", "migration", "canary", "shadow", "evaluation", "llm-as-judge", "openai-compatible", "vllm", "ollama"]
+
+[project.scripts]
+parachute = "modelparachute.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["modelparachute*"]

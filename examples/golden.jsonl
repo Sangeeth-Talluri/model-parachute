@@ -1,0 +1,4 @@
+{"id": "fact-capital", "messages": [{"role": "user", "content": "What is the capital of France?"}], "expect": {"contains": ["Paris"]}}
+{"id": "math", "messages": [{"role": "user", "content": "What is 2+2?"}], "expect": {"contains": ["4"]}}
+{"id": "json-format", "messages": [{"role": "user", "content": "Reply with JSON only: an object with name and role for Ada the engineer."}], "expect": {"json": {"required": ["name", "role"], "types": {"name": "string"}}}}
+{"id": "policy-refund", "messages": [{"role": "system", "content": "Refund policy: returns within 30 days with receipt."}, {"role": "user", "content": "Can I get a refund after 10 days with my receipt?"}], "expect": {"contains": ["30 days"]}}

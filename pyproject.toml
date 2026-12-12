@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "modelparachute"
-version = "0.1.0"
+version = "0.2.0"
 description = "Switch LLM models and providers with confidence: golden-set replay, shadow traffic, judge gates, canary ramp with auto-rollback."
 readme = "README.md"
 license = {text = "MIT"}
